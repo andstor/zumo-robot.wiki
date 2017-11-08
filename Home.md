@@ -1,4 +1,4 @@
-Welcome to the ZumoRobot wiki!
+Welcome to the ZumoRobot wiki! ![Zumo Robot](images/zumo-robot)
 
 This place holds mainly documentation over the **Pololu Zumo Robot**. Both in terms of hardware and software. However, you may also find tips and tricks related to both *git* and other things.
 
