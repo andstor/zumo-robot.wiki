@@ -3,7 +3,8 @@ The unneeded sensors can be cut according to the image below.
 
 [[/images/Zumo-Reflectance-Array-mod.jpg|Reflectance Array Modification]]
 
-We will only be needing the sensors on each side, a total of two sensors.
+We will only be needing the sensors on each side, a total of two sensors.  
+Chop at A0, A2, 11 and A3.
 
 ## Distance Measuring Sensor Unit
 
