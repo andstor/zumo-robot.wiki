@@ -1,6 +1,6 @@
 ## Distance Measuring Sensor Unit
 
-The Distance Sensor Unit should be mounted upright according to the below drawing.  
+The Distance Sensor Unit should be mounted upright according to the below drawing, as described [here](https://www.pololu.com/file/0J812/gp2y0a60szxf_e.pdf).  
 [[/images/Distance-sensor-mounting.png|Sensor mounting direction]]
 
 ## Zumo Reflectance Array
