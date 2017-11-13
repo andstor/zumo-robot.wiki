@@ -6,7 +6,7 @@ The unneeded sensors can be cut according to the image below.
 We will only be needing the sensors on each side, a total of two sensors.  
 Chop at **A0**, **A2**, **11** and **A3**.
 
-Software documentation available [here](QTR_arduino_library).
+Software documentation available [here](/files/QTR_arduino_library.png|QTR arduino library).
 
 ## Distance Measuring Sensor Unit
 
